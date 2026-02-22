@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --color-terracotta: #C05A3C;
+  --color-dark: #1a1a1a;
+  --color-cream: #F5F3EF;
+  --color-warm-gray: #E8E4DC;
+  --color-border-light: #D1CCC4;
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #555555;
+  --color-text-muted: #888888;
+  --color-text-dim: #666666;
+  --color-divider: #3a3a3a;
+}
+
+@layer base {
+  html, body {
+    height: 100%;
+  }
+
+  .font-heading {
+    font-family: "Space Grotesk", sans-serif;
+  }
+
+  .font-body {
+    font-family: "Inter", sans-serif;
+  }
+}
