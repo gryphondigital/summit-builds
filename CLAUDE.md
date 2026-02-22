@@ -36,6 +36,10 @@ Typography classes: `.font-heading` (Space Grotesk), `.font-body` (Inter).
 
 Max-width container: 1182px with px-14 horizontal padding.
 
+## Deployment
+
+Hosted on Vercel, connected to GitHub repo `gryphondigital/summit-builds`. Pushes to `main` trigger automatic deployments.
+
 ## Key Conventions
 
 - Path alias: `@/*` maps to `./src/*`

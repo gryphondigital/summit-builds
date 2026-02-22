@@ -11,6 +11,11 @@
   --color-text-muted: #888888;
   --color-text-dim: #666666;
   --color-divider: #3a3a3a;
+  --color-navy: #1B2A4A;
+  --color-orange: #F97316;
+  --color-slate: #475569;
+  --color-slate-light: #64748B;
+  --color-slate-muted: #94A3B8;
 }
 
 @layer base {
