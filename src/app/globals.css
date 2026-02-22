@@ -1,30 +1,26 @@
 @import "tailwindcss";
 
 :root {
-  --color-terracotta: #C05A3C;
-  --color-dark: #1a1a1a;
-  --color-cream: #F5F3EF;
-  --color-warm-gray: #E8E4DC;
-  --color-border-light: #D1CCC4;
-  --color-text-primary: #1a1a1a;
-  --color-text-secondary: #555555;
-  --color-text-muted: #888888;
-  --color-text-dim: #666666;
-  --color-divider: #3a3a3a;
   --color-navy: #1B2A4A;
+  --color-navy-deep: #0F172A;
+  --color-navy-dark: #0A1628;
+  --color-navy-card: #1E293B;
   --color-orange: #F97316;
-  --color-slate: #475569;
-  --color-slate-light: #64748B;
-  --color-slate-muted: #94A3B8;
+  --color-green: #16A34A;
+  --color-white: #FFFFFF;
+  --color-light: #F8FAFC;
+  --color-border: #E2E8F0;
+  --color-divider: #334155;
+  --color-text-dark: #1B2A4A;
+  --color-text-body: #64748B;
+  --color-text-body-dark: #94A3B8;
+  --color-text-muted: #475569;
+  --color-text-light: #CBD5E1;
 }
 
 @layer base {
   html, body {
     height: 100%;
-  }
-
-  .font-heading {
-    font-family: "Space Grotesk", sans-serif;
   }
 
   .font-body {

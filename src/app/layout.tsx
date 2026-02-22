@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Summit Builds | Custom Home Construction & Renovation",
+  title: "ACI | ADU Construction on the San Francisco Peninsula",
   description:
-    "From custom new construction to whole-home renovations, we transform your vision into expertly crafted living spaces that stand the test of time.",
+    "Designed, permitted, and built by one team. Custom detached, attached, and garage conversion ADUs — from foundation to certificate of occupancy.",
 };
 
 export default function RootLayout({
@@ -22,11 +22,11 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
           rel="stylesheet"
         />
       </head>
-      <body className="h-full font-body text-[var(--color-text-primary)] bg-[var(--color-cream)]">
+      <body className="h-full font-body text-[var(--color-text-dark)] bg-[var(--color-white)]">
         {children}
       </body>
     </html>
